@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f8f5;
+  color: #1b4332;
+}
+
+.app-container {
+  min-height: 100vh;
+}
+
+.landing-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.background-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/images/nursery-bg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: brightness(0.72);
+  z-index: 0;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  max-width: 1180px;
+  width: 92%;
+  padding: 48px;
+  background: rgba(12, 34, 24, 0.72);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  border: 1px solid rgba(183, 228, 199, 0.25);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.landing_content {
+  flex: 1;
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.landing_content h1 {
+  font-size: 3rem;
+  line-height: 1.15;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.landing_content p {
+  font-size: 1.25rem;
+  color: #d8f3dc;
+}
+
+.divider {
+  width: 64px;
+  height: 4px;
+  background-color: #52b788;
+  border-radius: 2px;
+}
+
+.get-started-button {
+  margin-top: 8px;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #2d6a4f;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.get-started-button:hover {
+  background-color: #40916c;
+  transform: translateY(-2px);
+}
+
+.aboutus_container {
+  flex: 1.25;
+}
+
+.product-list-container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+@media (max-width: 860px) {
+  .content {
+    flex-direction: column;
+    padding: 32px 24px;
+    gap: 28px;
+  }
+
+  .landing_content h1 {
+    font-size: 2.25rem;
+  }
+}

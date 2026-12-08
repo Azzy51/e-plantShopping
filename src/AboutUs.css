@@ -1,0 +1,20 @@
+.about-us-container {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #f4f7f5;
+  text-align: left;
+  line-height: 1.7;
+}
+
+.about-us-description {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #b7e4c7;
+  margin-bottom: 16px;
+}
+
+.about-us-content {
+  font-size: 1rem;
+  color: #e9f5ee;
+  margin-bottom: 14px;
+}
